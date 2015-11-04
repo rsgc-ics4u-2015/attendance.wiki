@@ -6,9 +6,9 @@ The system will allow teachers to take attendance of each class, and allow stude
 
 ## Product Backlog: User Stories
 
-*"The product backlog is a **prioritized features list** containing every desired feature or change to the product."* Source: [Mountain Goat Software > Scrum Overview](https://www.mountaingoatsoftware.com/agile/Scrum/overview)
+*"The product backlog is a* **prioritized features list** *containing every desired feature or change to the product."* Source: [Mountain Goat Software > Scrum Overview](https://www.mountaingoatsoftware.com/agile/Scrum/overview)
 
-*"User stories are short, simple **descriptions** of a feature told from the perspective of the person who desires the new capability, usually a user or customer of the system."* Source: [Mountain Goat Software > Agile > User Stories](https://www.mountaingoatsoftware.com/agile/user-stories)
+*"User stories are short, simple*  **descriptions** *of a feature told from the perspective of the person who desires the new capability, usually a user or customer of the system."* Source: [Mountain Goat Software > Agile > User Stories](https://www.mountaingoatsoftware.com/agile/user-stories)
 
 (Team members, read more about [what user stories mean](https://www.mountaingoatsoftware.com/agile/user-stories), in Agile development terms.)
 
@@ -23,6 +23,13 @@ The system will allow teachers to take attendance of each class, and allow stude
 * All users of a system can view a report showing how often a student has been absent, and how often they have been late.
 * Students and parents receive email notifications when they are marked absent or late.
 
-## Product backlog
+## Sprint backlogs
 
+*"The sprint backlog is a list of tasks to be completed in a sprint."* Source: [Mountain Goat Software > Scrum Overview](https://www.mountaingoatsoftware.com/agile/Scrum/overview)
+
+Sprint backlogs are managed in the [Issues](../../issues) section of this repository.
+
+**Labels** are used to categorize tasks by type (bug, enhancement, etc).
+
+**Milestones** are used to group tasks by sprint – to indicate what tasks will be completed in a given sprint.
 
