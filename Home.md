@@ -4,7 +4,7 @@
 
 The system will allow teachers to take attendance of each class, and allow students to potentially see how many lates/absences they have.  Additionally, if a student is late, they will receive an email, and after 5 emails fitz will be informed.  We will save thousands of student tuition dollars in replacing FA WEB.  To conclude, the attendance project is a great way to save the school some money and create a customized attendance system based on the teacher's needs.
 
-## Product Backlog: User Stories
+## Product Backlog (via collection of user stories)
 
 *"The product backlog is a* **prioritized features list** *containing every desired feature or change to the product."* Source: [Mountain Goat Software > Scrum Overview](https://www.mountaingoatsoftware.com/agile/Scrum/overview)
 
