@@ -29,7 +29,7 @@ The system will allow teachers to take attendance of each class, and allow stude
 
 Sprint backlogs are managed in the [Issues](../issues) section of this repository.
 
-**Labels** are used to categorize tasks by type (bug, enhancement, etc).
+**Labels** are used to categorize tasks by type (bug, enhancement, design, etc).
 
 **Milestones** are used to group tasks by sprint – to indicate what tasks will be completed in a given sprint.
 
