@@ -23,7 +23,7 @@ The system will allow teachers to take attendance of each class, and allow stude
 * All users of a system can view a report showing how often a student has been absent, and how often they have been late.
 * Students and parents receive email notifications when they are marked absent or late.
 
-## Sprint backlogs
+## Sprint Backlogs
 
 *"The sprint backlog is a list of tasks to be completed in a sprint."* Source: [Mountain Goat Software > Scrum Overview](https://www.mountaingoatsoftware.com/agile/Scrum/overview)
 
