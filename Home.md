@@ -8,7 +8,7 @@ The system will allow teachers to take attendance of each class, and allow stude
 
 (Team members, read more about [what user stories mean](https://www.mountaingoatsoftware.com/agile/user-stories), in Agile development terms.)
 
-- [*] As a teacher, I can login and quickly record attendance for my students.
+- [ ] As a teacher, I can login and quickly record attendance for my students.
 - [ ] As a system administrator, I can see a list of students.
 - [ ] As a system administrator, I can see a list of teachers.
 - [ ] As a teacher, I can see a list of my classes.
